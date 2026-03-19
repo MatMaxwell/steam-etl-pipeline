@@ -13,3 +13,260 @@
 2026-03-18 20:52:02 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
 2026-03-18 20:52:02 - Load took 0.47s
 2026-03-18 20:52:02 - Total pipeline took 6.17s
+2026-03-19 16:41:25 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 16:41:27 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 16:41:31 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 16:41:31 - Extract took 4.71s
+2026-03-19 16:41:31 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 16:41:31 - Drop columns took 0.02s
+2026-03-19 16:41:31 - [TRANSFORM] No duplicates found
+2026-03-19 16:41:31 - Drop duplicates took 0.03s
+2026-03-19 16:41:31 - [TRANSFORM] Casting numeric columns
+2026-03-19 16:41:31 - [TRANSFORM] Stripping whitespace
+2026-03-19 16:41:32 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 16:41:32 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 16:41:32 - Clean took 0.27s
+2026-03-19 16:41:32 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 16:41:32 - Load took 0.41s
+2026-03-19 16:41:32 - Total pipeline took 5.43s
+2026-03-19 17:00:04 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:00:10 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:00:10 - Extract took 5.89s
+2026-03-19 17:00:10 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:00:10 - Drop columns took 0.02s
+2026-03-19 17:00:10 - [TRANSFORM] No duplicates found
+2026-03-19 17:00:10 - Drop duplicates took 0.03s
+2026-03-19 17:00:10 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:00:10 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:00:11 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:00:11 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:00:11 - Clean took 0.31s
+2026-03-19 17:00:11 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:00:11 - Load took 0.44s
+2026-03-19 17:00:11 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:00:15 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:00:15 - Build star schema took 3.75s
+2026-03-19 17:00:15 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:00:19 - [S3] Upload complete
+2026-03-19 17:00:19 - Upload to S3 took 4.18s
+2026-03-19 17:00:19 - Total pipeline took 14.62s
+2026-03-19 17:14:08 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:14:13 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:14:13 - Extract took 4.84s
+2026-03-19 17:14:13 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:14:13 - Drop columns took 0.01s
+2026-03-19 17:14:13 - [TRANSFORM] No duplicates found
+2026-03-19 17:14:13 - Drop duplicates took 0.02s
+2026-03-19 17:14:13 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:14:13 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:14:13 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:14:13 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:14:13 - Clean took 0.27s
+2026-03-19 17:14:14 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:14:14 - Load took 0.41s
+2026-03-19 17:14:14 - [ANALYZE] Generating charts
+2026-03-19 17:14:15 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:14:15 - Analyze took 0.96s
+2026-03-19 17:14:15 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:14:18 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:14:18 - Build star schema took 3.82s
+2026-03-19 17:14:18 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:14:23 - [S3] Upload complete
+2026-03-19 17:14:23 - Upload to S3 took 4.10s
+2026-03-19 17:14:23 - Total pipeline took 14.43s
+2026-03-19 17:18:17 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:18:22 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:18:22 - Extract took 5.05s
+2026-03-19 17:18:22 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:18:22 - Drop columns took 0.02s
+2026-03-19 17:18:22 - [TRANSFORM] No duplicates found
+2026-03-19 17:18:22 - Drop duplicates took 0.03s
+2026-03-19 17:18:22 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:18:22 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:18:22 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:18:22 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:18:22 - Clean took 0.29s
+2026-03-19 17:18:22 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:18:22 - Load took 0.40s
+2026-03-19 17:18:22 - [ANALYZE] Generating charts
+2026-03-19 17:18:23 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:18:23 - Analyze took 1.02s
+2026-03-19 17:18:23 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:18:27 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:18:27 - Build star schema took 3.33s
+2026-03-19 17:18:27 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:18:31 - [S3] Upload complete
+2026-03-19 17:18:31 - Upload to S3 took 4.07s
+2026-03-19 17:18:31 - Total pipeline took 14.22s
+2026-03-19 17:19:51 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:19:55 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:19:55 - Extract took 3.81s
+2026-03-19 17:19:55 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:19:55 - Drop columns took 0.02s
+2026-03-19 17:19:55 - [TRANSFORM] No duplicates found
+2026-03-19 17:19:55 - Drop duplicates took 0.02s
+2026-03-19 17:19:55 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:19:55 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:19:55 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:19:55 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:19:55 - Clean took 0.27s
+2026-03-19 17:19:56 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:19:56 - Load took 0.41s
+2026-03-19 17:19:56 - [ANALYZE] Generating charts
+2026-03-19 17:19:57 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:19:57 - Analyze took 0.93s
+2026-03-19 17:19:57 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:20:00 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:20:00 - Build star schema took 3.58s
+2026-03-19 17:20:00 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:20:05 - [S3] Upload complete
+2026-03-19 17:20:05 - Upload to S3 took 4.29s
+2026-03-19 17:20:05 - Total pipeline took 13.33s
+2026-03-19 17:35:57 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:36:02 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:36:02 - Extract took 4.90s
+2026-03-19 17:36:02 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:36:02 - Drop columns took 0.02s
+2026-03-19 17:36:02 - [TRANSFORM] No duplicates found
+2026-03-19 17:36:02 - Drop duplicates took 0.02s
+2026-03-19 17:36:02 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:36:02 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:36:02 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:36:02 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:36:02 - Clean took 0.27s
+2026-03-19 17:36:02 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:36:02 - Load took 0.40s
+2026-03-19 17:36:02 - [ANALYZE] Generating charts
+2026-03-19 17:36:03 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:36:03 - Analyze took 1.01s
+2026-03-19 17:36:03 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:36:07 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:36:07 - Build star schema took 3.39s
+2026-03-19 17:36:07 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:36:11 - [S3] Upload complete
+2026-03-19 17:36:11 - Upload to S3 took 4.13s
+2026-03-19 17:36:11 - Total pipeline took 14.14s
+2026-03-19 17:37:30 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:37:34 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:37:34 - Extract took 4.95s
+2026-03-19 17:37:34 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:37:35 - Drop columns took 0.02s
+2026-03-19 17:37:35 - [TRANSFORM] No duplicates found
+2026-03-19 17:37:35 - Drop duplicates took 0.02s
+2026-03-19 17:37:35 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:37:35 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:37:35 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:37:35 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:37:35 - Clean took 0.27s
+2026-03-19 17:37:35 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:37:35 - Load took 0.40s
+2026-03-19 17:37:35 - [ANALYZE] Generating charts
+2026-03-19 17:37:36 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:37:36 - Analyze took 1.08s
+2026-03-19 17:37:36 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:37:39 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:37:39 - Build star schema took 2.46s
+2026-03-19 17:37:39 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:37:43 - [S3] Upload complete
+2026-03-19 17:37:43 - Upload to S3 took 4.31s
+2026-03-19 17:37:43 - Total pipeline took 13.50s
+2026-03-19 17:40:24 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:40:28 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:40:28 - Extract took 3.79s
+2026-03-19 17:40:28 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:40:28 - Drop columns took 0.01s
+2026-03-19 17:40:28 - [TRANSFORM] No duplicates found
+2026-03-19 17:40:28 - Drop duplicates took 0.02s
+2026-03-19 17:40:28 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:40:28 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:40:28 - [TRANSFORM] Cleaning list columns
+2026-03-19 17:40:28 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-19 17:40:28 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-19 17:40:28 - Clean took 0.60s
+2026-03-19 17:40:29 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-19 17:40:29 - Load took 0.39s
+2026-03-19 17:40:29 - [ANALYZE] Generating charts
+2026-03-19 17:40:30 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:40:30 - Analyze took 0.89s
+2026-03-19 17:40:30 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:40:32 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:40:32 - Build star schema took 2.26s
+2026-03-19 17:40:32 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:40:36 - [S3] Upload complete
+2026-03-19 17:40:36 - Upload to S3 took 4.11s
+2026-03-19 17:40:36 - Total pipeline took 12.08s
+2026-03-19 17:41:16 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:41:20 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:41:20 - Extract took 4.52s
+2026-03-19 17:41:20 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:41:20 - Drop columns took 0.01s
+2026-03-19 17:41:20 - [TRANSFORM] Removed 756 duplicate appids
+2026-03-19 17:41:20 - Drop duplicates took 0.08s
+2026-03-19 17:41:20 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:41:21 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:41:21 - [TRANSFORM] Cleaning list columns
+2026-03-19 17:41:21 - [TRANSFORM] Dropped 1 rows missing critical fields
+2026-03-19 17:41:21 - [TRANSFORM] Done - 94,191 rows x 15 columns
+2026-03-19 17:41:21 - Clean took 0.59s
+2026-03-19 17:41:21 - [LOAD] Wrote 94,191 rows to data/games_clean.csv
+2026-03-19 17:41:21 - Load took 0.38s
+2026-03-19 17:41:21 - [ANALYZE] Generating charts
+2026-03-19 17:41:22 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:41:22 - Analyze took 0.86s
+2026-03-19 17:41:22 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:41:24 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:41:24 - Build star schema took 2.30s
+2026-03-19 17:41:24 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:41:29 - [S3] Upload complete
+2026-03-19 17:41:29 - Upload to S3 took 4.10s
+2026-03-19 17:41:29 - Total pipeline took 12.84s
+2026-03-19 17:42:44 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:42:49 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:42:49 - Extract took 4.47s
+2026-03-19 17:42:49 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:42:49 - Drop columns took 0.01s
+2026-03-19 17:42:49 - [TRANSFORM] Removed 756 duplicate appids
+2026-03-19 17:42:49 - Drop duplicates took 0.08s
+2026-03-19 17:42:49 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:42:49 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:42:49 - [TRANSFORM] Cleaning list columns
+2026-03-19 17:42:50 - [TRANSFORM] Dropped 1 rows missing critical fields
+2026-03-19 17:42:50 - [TRANSFORM] Done - 94,191 rows x 15 columns
+2026-03-19 17:42:50 - Clean took 0.60s
+2026-03-19 17:42:50 - [LOAD] Wrote 94,191 rows to data/games_clean.csv
+2026-03-19 17:42:50 - Load took 0.37s
+2026-03-19 17:42:50 - [ANALYZE] Generating charts
+2026-03-19 17:42:51 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:42:51 - Analyze took 0.88s
+2026-03-19 17:42:51 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:42:54 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:42:54 - Build star schema took 2.74s
+2026-03-19 17:42:54 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:42:58 - [S3] Upload complete
+2026-03-19 17:42:58 - Upload to S3 took 4.13s
+2026-03-19 17:42:58 - Total pipeline took 13.28s
+2026-03-19 17:53:26 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-19 17:53:31 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-19 17:53:31 - Extract took 4.17s
+2026-03-19 17:53:31 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-19 17:53:31 - Drop columns took 0.02s
+2026-03-19 17:53:31 - [TRANSFORM] Removed 756 duplicate appids
+2026-03-19 17:53:31 - Drop duplicates took 0.07s
+2026-03-19 17:53:31 - [TRANSFORM] Casting numeric columns
+2026-03-19 17:53:31 - [TRANSFORM] Stripping whitespace
+2026-03-19 17:53:31 - [TRANSFORM] Cleaning list columns
+2026-03-19 17:53:31 - [TRANSFORM] Dropped 1 rows missing critical fields
+2026-03-19 17:53:31 - [TRANSFORM] Done - 94,191 rows x 15 columns
+2026-03-19 17:53:31 - Clean took 0.62s
+2026-03-19 17:53:32 - [LOAD] Wrote 94,191 rows to data/games_clean.csv
+2026-03-19 17:53:32 - Load took 0.37s
+2026-03-19 17:53:32 - [ANALYZE] Generating charts
+2026-03-19 17:53:33 - [ANALYZE] Saved 6 charts to data/charts/
+2026-03-19 17:53:33 - Analyze took 0.93s
+2026-03-19 17:53:33 - [SCHEMA] Building star schema from load.sql
+2026-03-19 17:53:36 - [SCHEMA] Database built at data/steam_games.db
+2026-03-19 17:53:36 - Build star schema took 3.27s
+2026-03-19 17:53:36 - [S3] Uploading data/steam_games.db (36.4 MB) to s3://steam-pipeline-matmaxwell2009/steam_games.db
+2026-03-19 17:53:40 - [S3] Upload complete
+2026-03-19 17:53:40 - Upload to S3 took 4.13s
+2026-03-19 17:53:40 - Total pipeline took 13.57s
