@@ -1,0 +1,15 @@
+2026-03-18 20:51:56 - [EXTRACT] Starting extraction from: data/games_raw.csv
+2026-03-18 20:52:01 - [EXTRACT] Loaded 94,948 rows and 47 columns
+2026-03-18 20:52:01 - Extract took 5.36s
+2026-03-18 20:52:01 - [TRANSFORM] Keeping 15 of 47 columns
+2026-03-18 20:52:01 - Drop columns took 0.02s
+2026-03-18 20:52:01 - [TRANSFORM] No duplicates found
+2026-03-18 20:52:01 - Drop duplicates took 0.03s
+2026-03-18 20:52:01 - [TRANSFORM] Casting numeric columns
+2026-03-18 20:52:01 - [TRANSFORM] Stripping whitespace
+2026-03-18 20:52:01 - [TRANSFORM] Dropped 2 rows missing critical fields
+2026-03-18 20:52:01 - [TRANSFORM] Done - 94,946 rows x 15 columns
+2026-03-18 20:52:01 - Clean took 0.30s
+2026-03-18 20:52:02 - [LOAD] Wrote 94,946 rows to data/games_clean.csv
+2026-03-18 20:52:02 - Load took 0.47s
+2026-03-18 20:52:02 - Total pipeline took 6.17s

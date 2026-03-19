@@ -1,2 +1,4 @@
-/venv
-data/
+data/games_raw.csv
+data/games_clean.csv
+data/steam_games.db
+data/charts/
